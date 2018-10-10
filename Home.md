@@ -1,4 +1,4 @@
 # Thoth
 
-## [Featuers](https://github.com/ProjetoESE/SRT/wiki/Home/Featuers)
-## [Code Documention ](https://github.com/ProjetoESE/SRT/wiki/Home/CodeDocumention)
+## [Featuers](https://github.com/ProjetoESE/SRT/wiki/Featuers)
+## [Code Documention ](https://github.com/ProjetoESE/SRT/wiki/CodeDocumention)
